@@ -1,0 +1,358 @@
+body {
+  background-color: #1d2226;
+}
+
+div {
+  color: white;
+}
+
+/* navbar */
+.navbar {
+  background-color: #1d2226;
+}
+.nav-link {
+  color: #ffffff;
+}
+
+.nav-link.active {
+  color: #B0B3B8 !important;
+}
+
+.navbar-brand {
+  color: #ffffff;
+  transition: color 0.3s;
+}
+
+.navbar-brand.active {
+  color: #B0B3B8 !important;
+}
+
+
+
+/* navbar */
+
+/* home */
+#home {
+  width: 100%;
+}
+#pembukaan {
+  padding-top: 15rem;
+}
+/* home */
+
+/* aboutme */
+.section-margin-top {
+  padding-top: 90px;
+}
+hr {
+  border-top: 3px solid white;
+}
+
+.tm-section-header {
+  margin-bottom: 70px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tm-section-title {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.section-padding-bottom {
+  padding-bottom: 60px;
+}
+
+#aboutme {
+  padding-top: 5rem;
+}
+
+#image-about {
+  width: 50%;
+  height: 50vh;
+  margin-top: 2rem;
+  margin-left: 8rem;
+  border-radius: 5%;
+}
+
+#aboutresponsive {
+  overflow-x: hidden;
+}
+
+/* aboutme */
+
+/* experience */
+/* #text-tipis {
+    font-weight: 300;
+    color: azure;
+} */
+
+/* background (opsional) */
+#experience {
+  background-color: #1d2226;
+  /* height: 100vh; */
+}
+
+/* timeline container */
+.timeline {
+  position: relative;
+  padding-left: 20px;
+}
+
+/* garis vertikal */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #383d40;
+}
+
+/* item */
+.timeline-item {
+  position: relative;
+  padding-bottom: 28px;
+}
+
+/* titik */
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  background-color: #0a66c2;
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+/* titik aktif (pekerjaan sekarang) */
+.timeline-dot.active {
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px #0a66c2;
+}
+
+/* konten */
+.timeline-content h5 {
+  font-weight: 500;
+}
+
+.timeline-content p {
+  font-size: 14px;
+}
+
+/* experience */
+
+/* my skill start */
+/* #skillpanjang {
+    height: 100vh;
+} */
+
+h4 {
+    text-align: center;
+}
+
+th {
+    text-align: center;
+}
+/* my skill end */
+
+/* footer star */
+#copy-footer {
+  backdrop-filter: blur(50px);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#copy-footer a {
+  text-decoration: none;
+}
+/* footer end */
+
+@media (max-width: 961px) {
+  /* navbar */
+  /* toggle */
+  .navbar {
+    background-color: #1d2226;
+  }
+  .navbar-toggler {
+    border: none;
+    padding: 0;
+  }
+
+  /* icon container */
+  .toggler-icon {
+    width: 30px;
+    height: 22px;
+    position: relative;
+    display: block;
+  }
+
+  /* garis hamburger */
+  .toggler-icon::before,
+  .toggler-icon::after,
+  .toggler-icon span {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  /* HILANGKAN BORDER & OUTLINE SAAT DIKLIK */
+  .navbar-toggler,
+  .navbar-toggler:focus,
+  .navbar-toggler:active,
+  .navbar-toggler:focus-visible {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  /* optional: hilangkan efek tap biru di mobile */
+  .navbar-toggler {
+    -webkit-tap-highlight-color: transparentwhite;
+  }
+
+  /* posisi garis */
+  .toggler-icon::before {
+    top: 0;
+  }
+  .toggler-icon span {
+    top: 9px;
+  }
+  .toggler-icon::after {
+    bottom: 0;
+  }
+
+  /* ANIMASI SAAT AKTIF */
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::before {
+    transform: rotate(45deg);
+    top: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::after {
+    transform: rotate(-45deg);
+    bottom: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon span {
+    opacity: 0;
+  }
+  /* ANIMASI SAAT AKTIF */
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::before {
+    transform: rotate(45deg);
+    top: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::after {
+    transform: rotate(-45deg);
+    bottom: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon span {
+    opacity: 0;
+  }
+  /* toggle */
+  /* navbar */
+}
+
+@media (max-width: 576px) {
+  /* navar  */
+  /* .navbar-toggler {
+    border-color: white;
+  }
+
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  } */
+  /* tombol */
+  .navbar {
+    background-color: #1d2226;
+  }
+
+  .navbar-toggler {
+    border: none;
+    padding: 0;
+  }
+
+  /* icon container */
+  .toggler-icon {
+    width: 30px;
+    height: 22px;
+    position: relative;
+    display: block;
+  }
+
+  /* garis hamburger */
+  .toggler-icon::before,
+  .toggler-icon::after,
+  .toggler-icon span {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  /* HILANGKAN BORDER & OUTLINE SAAT DIKLIK */
+  .navbar-toggler,
+  .navbar-toggler:focus,
+  .navbar-toggler:active,
+  .navbar-toggler:focus-visible {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  /* optional: hilangkan efek tap biru di mobile */
+  .navbar-toggler {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* posisi garis */
+  .toggler-icon::before {
+    top: 0;
+  }
+  .toggler-icon span {
+    top: 9px;
+  }
+  .toggler-icon::after {
+    bottom: 0;
+  }
+
+  /* ANIMASI SAAT AKTIF */
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::before {
+    transform: rotate(45deg);
+    top: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon::after {
+    transform: rotate(-45deg);
+    bottom: 9px;
+  }
+
+  .navbar-toggler[aria-expanded="true"] .toggler-icon span {
+    opacity: 0;
+  }
+
+  /* navar  */
+  /* home */
+  #pembukaan {
+    padding-top: 10rem;
+  }
+  /* home */
+
+  /* abnoutme */
+  #image-about {
+    margin-left: 7rem;
+  }
+  /* abnoutme */
+}
